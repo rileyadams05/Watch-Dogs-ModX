@@ -1,9 +1,6 @@
 # Watch Dogs | Mod X
 
 **18 single-player cheats** · BUDM4N · Watch Dogs (2014) · PC Version
-
-**No separate download is required.** BUDM4N's Watch Dogs trainer will be built directly into Mod X. Once integrated, all 18 single-player cheats will be available from the Watch Dogs page in the app.
-
 ## Available cheats
 
 | Category | Cheats |
