@@ -1,0 +1,5 @@
+[
+  {"atMs":0,"action":"absolute","dx":916,"dy":657},
+  {"atMs":200,"action":"buttonDown","key":"left"},
+  {"atMs":300,"action":"buttonUp","key":"left"}
+]

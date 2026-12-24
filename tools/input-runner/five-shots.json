@@ -1,0 +1,14 @@
+[
+  {"atMs":0,"action":"buttonDown","key":"right"},
+  {"atMs":250,"action":"buttonDown","key":"left"},
+  {"atMs":350,"action":"buttonUp","key":"left"},
+  {"atMs":550,"action":"buttonDown","key":"left"},
+  {"atMs":650,"action":"buttonUp","key":"left"},
+  {"atMs":850,"action":"buttonDown","key":"left"},
+  {"atMs":950,"action":"buttonUp","key":"left"},
+  {"atMs":1150,"action":"buttonDown","key":"left"},
+  {"atMs":1250,"action":"buttonUp","key":"left"},
+  {"atMs":1450,"action":"buttonDown","key":"left"},
+  {"atMs":1550,"action":"buttonUp","key":"left"},
+  {"atMs":1700,"action":"buttonUp","key":"right"}
+]

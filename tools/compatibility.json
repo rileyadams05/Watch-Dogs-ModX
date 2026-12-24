@@ -1,0 +1,9 @@
+{
+  "storefront": "Steam",
+  "gameFileVersion": "0, 1, 0, 1",
+  "cheatEngineVersion": "7.7.0.10621",
+  "modxVersion": "0.1.0",
+  "exeSha256": "6D547CE792A1AE8702A56C1285BE7FE994F8BDD5ADC8355D678D461B065EF017",
+  "dllSha256": "A4EEAD7A645AB4340A67622DA4BFC91789E8CECFD53F605499A0E4B09B3EE60A",
+  "compatibilityStatus": "Steam 1.06.329, 21 unique captured .text patterns and 18 live resolution checks passed. Custom level and XP targets passed live in the Aiden campaign, including save and reload at level 50 with 127500 XP. See docs/TEST-STATUS.md."
+}

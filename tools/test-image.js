@@ -1,0 +1,10 @@
+const fs=require('fs'),path=require('path'),{audit}=require('./audit-trainer');
+const table=fs.readFileSync(path.join(__dirname,'../WD-Trainer v1.04.CT'),'utf8');
+const image=fs.readFileSync(process.argv[2]);
+const {sites,ranges,rows}=audit(table,image);
+if(!rows.every(r=>r.ok)) throw Error('Unverified sites');
+console.log('local capture={size='+image.length+',header="'+image.subarray(0,ranges[0].rva).toString('hex')+'",ranges={');
+for(const r of ranges)console.log('{'+r.rva+','+r.bytes.length+'},');
+console.log('},sites={');
+for(const [key,{hits:[m]}] of sites)console.log(key+'={rva='+m.rva+',data="'+m.raw.toString('hex')+'"},');
+console.log('}}');

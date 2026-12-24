@@ -1,0 +1,842 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CheatTable CheatEngineTableVersion="45">
+  <CheatEntries>
+    <CheatEntry>
+      <ID>0</ID>
+      <Description>"Health and Fast Kill support (automatic)"</Description>
+      <Options moDeactivateChildrenAsWell="1"/>
+      <VariableType>Auto Assembler Script</VariableType>
+      <AssemblerScript>[ENABLE]
+{$lua}
+if syntaxcheck then return end
+assert(WD2014 and WD2014.change,"Enable the Watch Dogs table Lua script first")
+WD2014.change(0,true)
+{$asm}
+[DISABLE]
+{$lua}
+if syntaxcheck then return end
+assert(WD2014 and WD2014.change,"Enable the Watch Dogs table Lua script first")
+WD2014.change(0,false)
+{$asm}
+</AssemblerScript>
+      <CheatEntries>
+        <CheatEntry>
+          <ID>1</ID>
+          <Description>"Inf.Health"</Description>
+          <VariableType>Auto Assembler Script</VariableType>
+          <AssemblerScript>[ENABLE]
+{$lua}
+if syntaxcheck then return end
+assert(WD2014 and WD2014.change,"Enable the Watch Dogs table Lua script first")
+WD2014.change(1,true)
+{$asm}
+[DISABLE]
+{$lua}
+if syntaxcheck then return end
+assert(WD2014 and WD2014.change,"Enable the Watch Dogs table Lua script first")
+WD2014.change(1,false)
+{$asm}
+</AssemblerScript>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>2</ID>
+          <Description>"Fast Kill"</Description>
+          <VariableType>Auto Assembler Script</VariableType>
+          <AssemblerScript>[ENABLE]
+{$lua}
+if syntaxcheck then return end
+assert(WD2014 and WD2014.change,"Enable the Watch Dogs table Lua script first")
+WD2014.change(2,true)
+{$asm}
+[DISABLE]
+{$lua}
+if syntaxcheck then return end
+assert(WD2014 and WD2014.change,"Enable the Watch Dogs table Lua script first")
+WD2014.change(2,false)
+{$asm}
+</AssemblerScript>
+        </CheatEntry>
+      </CheatEntries>
+    </CheatEntry>
+        <CheatEntry>
+          <ID>3</ID>
+          <Description>"Inf.Cash"</Description>
+          <VariableType>Auto Assembler Script</VariableType>
+          <AssemblerScript>[ENABLE]
+{$lua}
+if syntaxcheck then return end
+assert(WD2014 and WD2014.change,"Enable the Watch Dogs table Lua script first")
+WD2014.change(3,true)
+{$asm}
+[DISABLE]
+{$lua}
+if syntaxcheck then return end
+assert(WD2014 and WD2014.change,"Enable the Watch Dogs table Lua script first")
+WD2014.change(3,false)
+{$asm}
+</AssemblerScript>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>4</ID>
+          <Description>"Inf.Skill Points"</Description>
+          <VariableType>Auto Assembler Script</VariableType>
+          <AssemblerScript>[ENABLE]
+{$lua}
+if syntaxcheck then return end
+assert(WD2014 and WD2014.change,"Enable the Watch Dogs table Lua script first")
+WD2014.change(4,true)
+{$asm}
+[DISABLE]
+{$lua}
+if syntaxcheck then return end
+assert(WD2014 and WD2014.change,"Enable the Watch Dogs table Lua script first")
+WD2014.change(4,false)
+{$asm}
+</AssemblerScript>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>18</ID>
+          <Description>"Set Level (Max 50)"</Description>
+          <VariableType>Auto Assembler Script</VariableType>
+          <AssemblerScript>[ENABLE]
+{$lua}
+if syntaxcheck then return end
+assert(WD2014 and WD2014.change,"Enable the Watch Dogs table Lua script first")
+WD2014.change(18,true)
+{$asm}
+[DISABLE]
+{$lua}
+if syntaxcheck then return end
+assert(WD2014 and WD2014.change,"Enable the Watch Dogs table Lua script first")
+WD2014.change(18,false)
+{$asm}
+</AssemblerScript>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>19</ID>
+          <Description>"Set Total XP"</Description>
+          <VariableType>Auto Assembler Script</VariableType>
+          <AssemblerScript>[ENABLE]
+{$lua}
+if syntaxcheck then return end
+assert(WD2014 and WD2014.change,"Enable the Watch Dogs table Lua script first")
+WD2014.change(19,true)
+{$asm}
+[DISABLE]
+{$lua}
+if syntaxcheck then return end
+assert(WD2014 and WD2014.change,"Enable the Watch Dogs table Lua script first")
+WD2014.change(19,false)
+{$asm}
+</AssemblerScript>
+        </CheatEntry>
+    <CheatEntry>
+      <ID>5</ID>
+      <Description>"Inf.Focus"</Description>
+      <VariableType>Auto Assembler Script</VariableType>
+      <AssemblerScript>[ENABLE]
+{$lua}
+if syntaxcheck then return end
+assert(WD2014 and WD2014.change,"Enable the Watch Dogs table Lua script first")
+WD2014.change(5,true)
+{$asm}
+[DISABLE]
+{$lua}
+if syntaxcheck then return end
+assert(WD2014 and WD2014.change,"Enable the Watch Dogs table Lua script first")
+WD2014.change(5,false)
+{$asm}
+</AssemblerScript>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>6</ID>
+      <Description>"Inf.Car Health"</Description>
+      <VariableType>Auto Assembler Script</VariableType>
+      <AssemblerScript>[ENABLE]
+{$lua}
+if syntaxcheck then return end
+assert(WD2014 and WD2014.change,"Enable the Watch Dogs table Lua script first")
+WD2014.change(6,true)
+{$asm}
+[DISABLE]
+{$lua}
+if syntaxcheck then return end
+assert(WD2014 and WD2014.change,"Enable the Watch Dogs table Lua script first")
+WD2014.change(6,false)
+{$asm}
+</AssemblerScript>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>7</ID>
+      <Description>"Inf.Battery"</Description>
+      <VariableType>Auto Assembler Script</VariableType>
+      <AssemblerScript>[ENABLE]
+{$lua}
+if syntaxcheck then return end
+assert(WD2014 and WD2014.change,"Enable the Watch Dogs table Lua script first")
+WD2014.change(7,true)
+{$asm}
+[DISABLE]
+{$lua}
+if syntaxcheck then return end
+assert(WD2014 and WD2014.change,"Enable the Watch Dogs table Lua script first")
+WD2014.change(7,false)
+{$asm}
+</AssemblerScript>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>8</ID>
+      <Description>"Inf.Ammo - Inf.Items"</Description>
+      <VariableType>Auto Assembler Script</VariableType>
+      <AssemblerScript>[ENABLE]
+{$lua}
+if syntaxcheck then return end
+assert(WD2014 and WD2014.change,"Enable the Watch Dogs table Lua script first")
+WD2014.change(8,true)
+{$asm}
+[DISABLE]
+{$lua}
+if syntaxcheck then return end
+assert(WD2014 and WD2014.change,"Enable the Watch Dogs table Lua script first")
+WD2014.change(8,false)
+{$asm}
+</AssemblerScript>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>9</ID>
+      <Description>"No Wanted Level"</Description>
+      <VariableType>Auto Assembler Script</VariableType>
+      <AssemblerScript>[ENABLE]
+{$lua}
+if syntaxcheck then return end
+assert(WD2014 and WD2014.change,"Enable the Watch Dogs table Lua script first")
+WD2014.change(9,true)
+{$asm}
+[DISABLE]
+{$lua}
+if syntaxcheck then return end
+assert(WD2014 and WD2014.change,"Enable the Watch Dogs table Lua script first")
+WD2014.change(9,false)
+{$asm}
+</AssemblerScript>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>10</ID>
+      <Description>"Undetect By Police"</Description>
+      <VariableType>Auto Assembler Script</VariableType>
+      <AssemblerScript>[ENABLE]
+{$lua}
+if syntaxcheck then return end
+assert(WD2014 and WD2014.change,"Enable the Watch Dogs table Lua script first")
+WD2014.change(10,true)
+{$asm}
+[DISABLE]
+{$lua}
+if syntaxcheck then return end
+assert(WD2014 and WD2014.change,"Enable the Watch Dogs table Lua script first")
+WD2014.change(10,false)
+{$asm}
+</AssemblerScript>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>11</ID>
+      <Description>"No Reload"</Description>
+      <VariableType>Auto Assembler Script</VariableType>
+      <AssemblerScript>[ENABLE]
+{$lua}
+if syntaxcheck then return end
+assert(WD2014 and WD2014.change,"Enable the Watch Dogs table Lua script first")
+WD2014.change(11,true)
+{$asm}
+[DISABLE]
+{$lua}
+if syntaxcheck then return end
+assert(WD2014 and WD2014.change,"Enable the Watch Dogs table Lua script first")
+WD2014.change(11,false)
+{$asm}
+</AssemblerScript>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>12</ID>
+      <Description>"Inf.Hacking Timer"</Description>
+      <VariableType>Auto Assembler Script</VariableType>
+      <AssemblerScript>[ENABLE]
+{$lua}
+if syntaxcheck then return end
+assert(WD2014 and WD2014.change,"Enable the Watch Dogs table Lua script first")
+WD2014.change(12,true)
+{$asm}
+[DISABLE]
+{$lua}
+if syntaxcheck then return end
+assert(WD2014 and WD2014.change,"Enable the Watch Dogs table Lua script first")
+WD2014.change(12,false)
+{$asm}
+</AssemblerScript>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>13</ID>
+      <Description>"Inf.Digital Trip Time"</Description>
+      <VariableType>Auto Assembler Script</VariableType>
+      <AssemblerScript>[ENABLE]
+{$lua}
+if syntaxcheck then return end
+assert(WD2014 and WD2014.change,"Enable the Watch Dogs table Lua script first")
+WD2014.change(13,true)
+{$asm}
+[DISABLE]
+{$lua}
+if syntaxcheck then return end
+assert(WD2014 and WD2014.change,"Enable the Watch Dogs table Lua script first")
+WD2014.change(13,false)
+{$asm}
+</AssemblerScript>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>14</ID>
+      <Description>"Inf.Spider Energy"</Description>
+      <VariableType>Auto Assembler Script</VariableType>
+      <AssemblerScript>[ENABLE]
+{$lua}
+if syntaxcheck then return end
+assert(WD2014 and WD2014.change,"Enable the Watch Dogs table Lua script first")
+WD2014.change(14,true)
+{$asm}
+[DISABLE]
+{$lua}
+if syntaxcheck then return end
+assert(WD2014 and WD2014.change,"Enable the Watch Dogs table Lua script first")
+WD2014.change(14,false)
+{$asm}
+</AssemblerScript>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>15</ID>
+      <Description>"Full Reputation"</Description>
+      <VariableType>Auto Assembler Script</VariableType>
+      <AssemblerScript>[ENABLE]
+{$lua}
+if syntaxcheck then return end
+assert(WD2014 and WD2014.change,"Enable the Watch Dogs table Lua script first")
+WD2014.change(15,true)
+{$asm}
+[DISABLE]
+{$lua}
+if syntaxcheck then return end
+assert(WD2014 and WD2014.change,"Enable the Watch Dogs table Lua script first")
+WD2014.change(15,false)
+{$asm}
+</AssemblerScript>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>16</ID>
+      <Description>"Undetect In Missions"</Description>
+      <VariableType>Auto Assembler Script</VariableType>
+      <AssemblerScript>[ENABLE]
+{$lua}
+if syntaxcheck then return end
+assert(WD2014 and WD2014.change,"Enable the Watch Dogs table Lua script first")
+WD2014.change(16,true)
+{$asm}
+[DISABLE]
+{$lua}
+if syntaxcheck then return end
+assert(WD2014 and WD2014.change,"Enable the Watch Dogs table Lua script first")
+WD2014.change(16,false)
+{$asm}
+</AssemblerScript>
+    </CheatEntry>
+  </CheatEntries>
+  <UserdefinedSymbols/>
+  <LuaScript>
+-- Watch Dogs (2014), offline single-player. The launcher is never started here.
+if WD2014 and WD2014.waiter then WD2014.waiter.destroy() end
+local W={module='Disrupt_b64.dll'}
+WD2014=W
+
+local function fail(feature,why)
+  local message=('[Watch Dogs / %s] %s (PID %s, %s)'):format(
+    feature,why,tostring(getOpenedProcessID()),W.module)
+  print(message)
+  error(message,0)
+end
+
+-- CE 7.7 exposes the Windows module base and SizeOfImage through enumModules.
+local function discover()
+  local pid
+  local processes=getProcessList or getProcesslist
+  for id,name in pairs(processes()) do
+    if name:lower()=='watch_dogs.exe' then
+      if pid then return nil,'Multiple Watch_Dogs.exe processes. Keep one game open.' end
+      pid=tonumber(id)
+    end
+  end
+  if not pid then return nil,'Waiting for Watch_Dogs.exe' end
+  local engine,game
+  for _,m in ipairs(enumModules(pid) or {}) do
+    local name=m.Name:lower()
+    if name=='watch_dogs.exe' then game=true end
+    if name==W.module:lower() then
+      if engine then return nil,'Multiple engine modules detected' end
+      engine=m
+    end
+  end
+  if not game or not engine or not engine.Is64Bit or (engine.Address or 0)&lt;=0
+      or (engine.Size or 0)&lt;=0 then return nil,'Waiting for the 64-bit engine image' end
+  if getOpenedProcessID()~=pid then
+    local list=getAddressList()
+    for i=0,list.Count-1 do
+      if list[i].Active then return nil,'Disable active records before changing process' end
+    end
+    openProcess(pid)
+  end
+  if getOpenedProcessID()~=pid or getAddressSafe(W.module)~=engine.Address
+      or getModuleSize(W.module)~=engine.Size then
+    return nil,'Waiting for matching engine symbols and image size'
+  end
+  return {pid=pid,base=engine.Address,size=engine.Size}
+end
+
+function W.ready(feature)
+  local ok,img,why=pcall(discover)
+  if not ok then fail(feature,'Module enumeration failed: '..tostring(img)) end
+  if not img then fail(feature,why..'. Retry after loading single-player.') end
+  return img
+end
+
+local function bounds(feature,img,a,len)
+  if not a or a&lt;img.base or len&lt;1 or a-img.base&gt;img.size-len then
+    fail(feature,'Resolved address outside the engine image')
+  end
+  return a
+end
+
+local sites={
+  act1={pattern='F3 0F 10 41 ?? F3 0F 5C 41 ?? 0F 54 05 ?? ?? ?? ?? 0F 14 C0',at=0,width=5},
+  act2={pattern='48 89 51 ?? C3 CC CC CC CC CC CC CC CC CC CC CC F3 0F 10 41 ?? C3 CC CC CC CC CC CC CC CC CC CC F3 0F 10 41 ?? C3',at=16,width=5},
+  fastkill={pattern='F3 0F 11 49 ?? 0F 84 ?? ?? ?? ?? 80 79 ?? 00 0F 84 ?? ?? ?? ?? 8B 84 24 ?? ?? ?? ?? 48 8D 51 ?? 48 8D 4C 24 ?? 0F 28 D9',at=0,width=5},
+  focus={pattern='48 8B 05 ?? ?? ?? ?? 83 B8 ?? ?? ?? ?? 00 74 ?? F3 0F 10 41 ?? C3 F3 0F 10 81 ?? ?? ?? ?? C3',at=22,width=8},
+  car={pattern='41 0F 2F B6 ?? ?? ?? ?? 72 ?? 45 84 E4',at=0,width=8},
+  ratio={pattern='48 8B 41 ?? F3 0F 10 81 ?? ?? ?? ?? 0F 57 C9 F3 0F 5E 40 ?? 0F 2F C1 76 ?? F3 0F 10 0D ?? ?? ?? ?? 0F 2F C1 76 ?? F3 0F 11 89 ?? ?? ?? ?? C3 0F 28 C1 F3 0F 11 81 ?? ?? ?? ?? C3',at=0,width=0},
+  battery={pattern='F3 0F 10 81 ?? ?? ?? ?? F3 0F 58 89 ?? ?? ?? ?? 0F 2F C8 72 ?? 0F 28 C8 F3 0F 11 89 ?? ?? ?? ?? E8 ?? ?? ?? ?? 48 83 C4 20 5B C3',at=8,width=8},
+  ammo_first={pattern='48 83 7F ?? 00 8B D8 74 ?? 8B C8 BA ?? ?? ?? ?? 48 89 74 24 ?? 8B 77 ?? 81 F1 ?? ?? ?? ?? E8 ?? ?? ?? ?? CC 48 89 44 24 ?? 8B 4C 24 ?? 48 C1 E8 20 69 C0 ?? ?? ?? ?? 69 C9 ?? ?? ?? ?? 2B C1 79 ?? 05 ?? ?? ?? ?? 33 D2 48 98 48 F7 F6 48 8B 47 ?? 48 8B 74 24 ?? 8B CA 48 8B 14 C8 48 85 D2 74 ?? 3B 5A ?? 74 ?? 48 8B 12 48 85 D2 75 ?? 33 C0 48 8B 5C 24 ?? 48 83 C4 20 5F C3 48 85 D2 74 ?? 8B 42 ?? 48 8B 5C 24 ?? 48 83 C4 20 5F C3',at=128,width=8},
+  ammo_second={pattern='48 83 7F ?? 00 74 ?? 8B CB BA ?? ?? ?? ?? 48 89 74 24 ?? 8B 77 ?? 81 F1 ?? ?? ?? ?? 55 E8 ?? ?? ?? ?? 48 89 44 24 ?? 8B 4C 24 ?? 48 C1 E8 20 69 C0 ?? ?? ?? ?? 69 C9 ?? ?? ?? ?? 2B C1 79 ?? 05 ?? ?? ?? ?? 33 D2 48 98 48 F7 F6 48 8B 47 ?? 48 8B 74 24 ?? 8B CA 48 8B 14 C8 48 85 D2 74 ?? 3B 5A ?? 74 ?? 48 8B 12 48 85 D2 75 ?? 33 C0 48 8B 5C 24 ?? 48 83 C4 20 5F C3 48 85 D2 74 ?? 8B 42 ?? 48 8B 5C 24 ?? 48 83 C4 20 5F C3',at=126,width=8},
+  wanted={pattern='F3 0F 2C C8 85 C9 48 8B 0D ?? ?? ?? ?? 0F 95 C2 E8 ?? ?? ?? ?? B8 ?? ?? ?? ?? 48 83 C4 20 5B C3',at=0,width=0},
+  setter={pattern='88 91 ?? ?? ?? ?? 84 D2 75 ?? C6 81 ?? ?? ?? ?? 01 C3 66 C7 81 ?? ?? ?? ?? ?? ?? C3',at=0,width=0},
+  police={pattern='8B 48 ?? 49 8B 45 ?? FF 40 ?? 41 89 4C 24 ?? 48 8B 0F',at=0,width=7},
+  reload={pattern='FF 8F ?? ?? ?? ?? 85 C0 7E ?? FF C8 89 87 ?? ?? ?? ?? 48 8B 1E',at=0,width=6},
+  hacking={pattern='F3 0F 11 81 ?? ?? ?? ?? 48 8B 05 ?? ?? ?? ?? 80 78 ?? 00 75 ?? 83 79 ?? FF',at=0,width=8},
+  trip={pattern='73 ?? 48 8B 03 F3 0F 10 73 ?? 48 8B CB FF 50 ?? F3 0F 10 4B ?? F3 0F 5C C6 F3 0F 5C C8 0F 2F CF 72 ?? 0F 28 F9 0F 28 C7',at=21,width=8},
+  spider={pattern='F3 0F 10 83 ?? ?? ?? ?? F3 0F 5E 83 ?? ?? ?? ?? F3 0F 11 87 ?? ?? ?? ?? 48 8B 03',at=0,width=8},
+  reputation={pattern='49 33 CB 52 E8 ?? ?? ?? ?? 48 89 44 24 ?? 8B 4C 24 ?? 48 C1 E8 20 69 C0 ?? ?? ?? ?? 69 C9 ?? ?? ?? ?? 2B C1 79 ?? 05 ?? ?? ?? ?? 33 D2 48 98 48 F7 F7 48 8B 43 ?? 48 8B 7C 24 ?? 8B CA 48 8B 14 C8 48 85 D2 74 ?? 8B 44 24 ?? 3B 42 ?? 74 ?? 48 8B 12 48 85 D2 75 ?? 33 C0 48 83 C4 20 5B C3 48 85 D2 74 ?? 8B 42 ?? 48 83 C4 20 5B C3',at=100,width=7},
+  mission={pattern='48 83 EC 28 F3 0F 10 51 ?? F3 0F 10 05 ?? ?? ?? ?? 0F 57 DB',at=0,width=4},
+  player={pattern='FF C8 75 ?? 48 8B 4C 24 ?? E8 ?? ?? ?? ?? 48 8B 05 ?? ?? ?? ?? 48 85 C0 0F 84 ?? ?? ?? ?? 8B 98 ?? ?? ?? ?? 8B 80 ?? ?? ?? ?? 4C 89 A4 24 ?? ?? ?? ?? 89 85 ?? ?? ?? ?? 48 8B 86 ?? ?? ?? ?? 48 8D 15 ?? ?? ?? ?? 44 8B 60 ?? 48 8D 4C 24 ?? 4C 89 AC 24 ?? ?? ?? ?? 41 FF CC',at=0,width=0},
+  cash={pattern='48 8B 3D ?? ?? ?? ?? 4C 8D 45 ?? 8B 87 ?? ?? ?? ?? 8B 9F ?? ?? ?? ?? 66 0F EF C0',at=0,width=0},
+  skill={pattern='48 8B 05 ?? ?? ?? ?? 89 88 ?? ?? ?? ?? C3 CC CC CC CC CC CC CC CC CC CC CC CC CC CC CC CC CC CC 48 8B 05 ?? ?? ?? ?? 88 88 ?? ?? ?? ?? C3',at=0,width=0},
+}
+local requirements={
+ [0]='act1',[1]='act1 act2',[2]='act1 fastkill',[3]='player cash',[4]='player skill',
+ [5]='focus',[6]='car ratio',[7]='battery',[8]='ammo_first ammo_second',[9]='wanted setter',
+ [10]='police',[11]='reload',[12]='hacking',[13]='trip',[14]='spider',[15]='reputation',
+ [16]='mission',[18]='player',[19]='player'
+}
+W.sites,W.requirements=sites,requirements
+local active={}
+local function bytes(a,n)
+  local t=readBytes(a,n,true)
+  assert(t and #t==n,'unreadable memory')
+  return string.char(table.unpack(t))
+end
+local function hex(s)
+  return (s:gsub('.',function(c) return ('%02X '):format(c:byte()) end)):sub(1,-2)
+end
+local function sections(img)
+  local function read(off,fmt)
+    local n=string.packsize(fmt)
+    assert(off&gt;=0 and off+n&lt;=img.size,'PE header outside image')
+    return (string.unpack(fmt,bytes(img.base+off,n)))
+  end
+  assert(read(0,'&lt;I2')==0x5A4D,'invalid DOS header')
+  local pe=read(60,'&lt;I4')
+  assert(read(pe,'&lt;I4')==0x4550 and read(pe+4,'&lt;I2')==0x8664,'expected AMD64 PE')
+  local count,opt=read(pe+6,'&lt;I2'),read(pe+20,'&lt;I2')
+  assert(count&gt;0 and count&lt;=96 and opt&gt;=64 and read(pe+24,'&lt;I2')==0x20B,'invalid PE32+')
+  assert(read(pe+24+56,'&lt;I4')==img.size,'SizeOfImage changed')
+  local out={}
+  for i=0,count-1 do
+    local s=pe+24+opt+40*i
+    local len,rva,flags=read(s+8,'&lt;I4'),read(s+12,'&lt;I4'),read(s+36,'&lt;I4')
+    if (flags &amp; 0x20000000)~=0 and len&gt;0 then
+      assert(rva&gt;0 and rva+len&lt;=img.size,'invalid executable section')
+      out[#out+1]={lo=img.base+rva,hi=img.base+rva+len,name=read(s,'c8'):gsub('%z.*','')}
+    end
+  end
+  assert(#out&gt;0,'no executable sections')
+  return out
+end
+local function scanSection(r,pattern,n)
+  local scan=createMemScan()
+  local list
+  local ok,count,first=pcall(function()
+    scan.firstScan(soExactValue,vtByteArray,rtRounded,pattern,'',r.lo,r.hi-1,'+X',fsmNotAligned,'1',true,false,false,false)
+    scan.waitTillDone()
+    list=createFoundList(scan)
+    list.initialize()
+    local num=list.Count
+    if num==0 then return 0 end
+    local a=tonumber(list.Address[0],16)
+    assert(a and a&gt;=r.lo and a+n&lt;=r.hi,'match crosses executable section')
+    return num,a
+  end)
+  if list then list.destroy() end
+  scan.destroy()
+  if not ok then error(count,0) end
+  return count,first
+end
+local function locate(img,key)
+  local spec=sites[key]
+  local tokens={}
+  for token in spec.pattern:gmatch('%S+') do tokens[#tokens+1]=token end
+  local count,address,section=0
+  for _,r in ipairs(img.ranges) do
+    if r.hi-r.lo&gt;=#tokens then
+      local n,a=scanSection(r,spec.pattern,#tokens)
+      if n&gt;0 then count=count+n address=a section=r.name end
+    end
+  end
+  assert(count~=0,key..': 0 matches')
+  assert(count==1,key..': multiple matches ('..count..')')
+  local raw=bytes(address,#tokens)
+  for i,t in ipairs(tokens) do
+    assert(t=='??' or raw:byte(i)==tonumber(t,16),key..': opcode mismatch')
+  end
+  return {address=address,section=section,raw=raw,at=address+spec.at,
+          original=raw:sub(spec.at+1,spec.at+spec.width)}
+end
+-- Indexes below refer to operand bytes in a matched instruction sequence, never RVAs.
+local function field(site,index,width)
+  local d=string.unpack(width==1 and '&lt;i1' or '&lt;i4',site.raw,index+1)
+  assert(math.abs(d)&lt;0x100000,'implausible field displacement')
+  return d
+end
+local function relative(img,site,index,size)
+  local d=string.unpack('&lt;i4',site.raw,index+1)
+  return bounds('relative operand',img,site.address+index+4+d,size)
+end
+local function current(img)
+  return getOpenedProcessID()==img.pid and getAddressSafe(W.module)==img.base and getModuleSize(W.module)==img.size
+end
+local function resolve(id,label)
+  local img=W.ready(label)
+  img.ranges=sections(img)
+  local p={img=img,id=id,patches={},blocks={}}
+  for k in requirements[id]:gmatch('%S+') do
+    if k=='act1' and active[0] then
+      assert(current(active[0].img) and bytes(active[0].act1.at,5)==active[0].patches[1].replacement,'shared capture changed')
+      p.act1=active[0].act1
+    else p[k]=locate(img,k) end
+  end
+  if p.act1 then
+    p.hp=field(p.act1,4,1)
+    p.max=field(p.act1,9,1)
+    assert(p.hp~=p.max,'health fields overlap')
+    if p.act2 then assert(field(p.act2,20,1)==p.hp and field(p.act2,36,1)==p.max,'health getter mismatch') end
+    if p.fastkill then assert(field(p.fastkill,4,1)==p.hp,'damage field mismatch') end
+  elseif p.player then
+    p.slot=relative(img,p.player,17,8)
+    p.level=field(p.player,32)
+    p.value=id==18 and p.level or field(p.player,38)
+    if p.cash or p.skill then
+      assert(relative(img,p.cash or p.skill,3,8)==p.slot,'player globals disagree')
+      if p.cash then assert(field(p.cash,19)==field(p.player,38),'XP fields disagree') end
+      p.value=p.cash and field(p.cash,13) or field(p.skill,9)
+    end
+    assert(id==18 or p.value~=p.level,'player field overlap')
+  elseif p.car then
+    p.life,p.ratioField=field(p.car,4),field(p.ratio,42)
+    assert(field(p.ratio,8)==p.life and p.ratioField==field(p.ratio,54) and p.life~=p.ratioField,'vehicle health fields disagree')
+  elseif p.battery then
+    assert(field(p.battery,12)==field(p.battery,28) and field(p.battery,4)~=field(p.battery,12),'battery field mismatch')
+  elseif p.wanted then
+    assert(relative(img,p.wanted,17,#p.setter.raw)==p.setter.address,'wrong police setter')
+    p.slot=relative(img,p.wanted,9,8)
+    p.flag,p.clear=field(p.setter,2),field(p.setter,12)
+    assert(p.clear==field(p.setter,21) and p.setter.raw:sub(26,27)=='\0\0' and math.abs(p.flag-p.clear)&gt;1,'police fields disagree')
+  end
+  assert(current(img),'game changed during scan')
+  return p
+end
+local function name(id)
+  return ('#%d %s'):format(id,getAddressList().getMemoryRecordByID(id).Description)
+end
+function W.audit(id)
+  local ok,p=pcall(resolve,id,name(id))
+  if not ok then return false,name(id)..' '..tostring(p) end
+  local r={}
+  for k in requirements[id]:gmatch('%S+') do r[#r+1]=k..'='..p[k].section end
+  return true,name(id)..' '..table.concat(r,', ')
+end
+
+
+-- Only replay explicitly audited register/stack operands. No relative call, branch or
+-- RIP-relative instruction is copied to a cave. All displacement bytes come from the match.
+local function raw(s)
+  return (s:gsub('%s',''):gsub('..',function(h) return string.char(tonumber(h,16)) end))
+end
+local function dword(n) return string.pack('&lt;i4',n) end
+local function branch(code,body)
+  assert(#body&lt;=127,'short branch out of range')
+  return raw(code)..string.char(#body)..body
+end
+local function jump(src,dst)
+  local n=dst-src-5
+  assert(n&gt;=-0x80000000 and n&lt;=0x7fffffff,'near jump out of range')
+  return raw('E9')..dword(n)
+end
+local function block(p,s,key)
+  local symbol='wd2014_'..key
+  local script=('[ENABLE]\nalloc(%s,1000,%X)\nregistersymbol(%s)\n[DISABLE]\nunregistersymbol(%s)\ndealloc(%s)'):format(symbol,s.at,symbol,symbol,symbol)
+  local ok,info=autoAssemble(script)
+  assert(ok and type(info)=='table','near allocation failed for '..key)
+  p.blocks[#p.blocks+1]={script=script,info=info}
+  local a=getAddressSafe(symbol)
+  assert(a and math.abs(a-s.at)&lt;0x7ffff000,'no reachable cave for '..key)
+  return a
+end
+local function release(p)
+  for _,b in ipairs(p.blocks) do
+    local ok,freed=pcall(autoAssemble,b.script,false,b.info)
+    if not ok or not freed then print(name(p.id)..': could not free inactive cave') end
+  end
+  p.blocks={}
+end
+local function patch(p,s,replacement)
+  assert(#replacement==#s.original,'patch width mismatch')
+  p.patches[#p.patches+1]={at=s.at,original=s.original,replacement=replacement}
+end
+local function cave(p,key,body)
+  local s=p[key]
+  local a=block(p,s,key)
+  if key=='act1' then
+    p.capture=a+512
+    assert(writeBytes(p.capture,{0,0,0,0,0,0,0,0}) and readQword(p.capture)==0,'capture initialization failed')
+  end
+  local code=body(s,p.capture)
+  assert(#code&lt;480 and #s.original&gt;=5,'invalid cave size')
+  code=code..jump(a+#code,s.at+#s.original)
+  assert(writeBytes(a,{code:byte(1,-1)}) and bytes(a,#code)==code,'cave initialization failed')
+  patch(p,s,jump(s.at,a)..string.rep(raw('90'),#s.original-5))
+end
+local function health(p,s)
+  -- Preserve flags and RSI. Compare RCX against the live pointer captured by act1.
+  local head=raw('9C 56 48 BE')..string.pack('&lt;I8',active[0].capture)
+  local tail=raw('5E 9D')
+  local player=raw('48 39 0E')
+  local limit=raw('81 B9')..dword(p.max)..string.pack('&lt;f',4300)
+  if p.id==1 then
+    local refill=raw('50 8B 81')..dword(p.max)..raw('89 81')..dword(p.hp)..raw('58')
+    return head..limit..branch('7F',player..branch('75',refill))..tail..s.original
+  end
+  -- Damage store is replaced only for non-player targets below the original cap.
+  local kill=raw('C7 81')..dword(p.hp)..dword(0)
+  local skip=branch('EB',s.original)
+  local damage=player..branch('74',kill..skip:sub(1,2))
+  return head..limit..branch('7F',raw('48 83 3E 00')..branch('74',damage))..s.original..tail
+end
+local function vehicle(p,s)
+  local hp,r=dword(p.life),dword(p.ratioField)
+  -- Preserve XMM0; calculate maximum from current health / normalized ratio.
+  local code=raw('48 83 EC 10 F3 0F 7F 04 24 F3 41 0F 10 86')..hp
+    ..raw('F3 41 0F 5E 86')..r..raw('F3 41 0F 11 86')..hp
+    ..raw('41 C7 86')..r..string.pack('&lt;f',1)..raw('F3 0F 6F 04 24 48 83 C4 10')
+  code=raw('41 83 BE')..hp..raw('00')..branch('7E',code)
+  code=raw('41 81 BE')..r..string.pack('&lt;f',1)..branch('73',code)
+  return raw('9C 41 83 BE')..r..raw('00')..branch('7E',code)..raw('9D')..s.original
+end
+local function prepare(p)
+  local id=p.id
+  if id==0 then
+    cave(p,'act1',function(s,capture)
+      return raw('56 48 BE')..string.pack('&lt;I8',capture)..raw('48 89 0E 5E')..s.original
+    end)
+  elseif id==1 or id==2 then
+    cave(p,id==1 and 'act2' or 'fastkill',function(s) return health(p,s) end)
+  elseif id==5 then
+    cave(p,'focus',function(s) return raw('C7 81')..dword(field(s,26))..string.pack('&lt;f',1)..s.original end)
+  elseif id==6 then
+    cave(p,'car',function(s) return vehicle(p,s) end)
+  elseif id==7 then
+    cave(p,'battery',function(s) return raw('D9 81')..dword(field(s,4))..raw('D9 99')..dword(field(s,12))..s.original end)
+  elseif id==8 or id==10 or id==15 then
+    local function store(s)
+      -- RAX for the scan progress, RDX for inventory and reputation.
+      return raw(id==10 and 'C7 80' or 'C7 82')..dword(field(s,s.at-s.address+2,1))
+        ..dword(id==8 and 999 or id==15 and 600 or 0)..s.original
+    end
+    if id==8 then cave(p,'ammo_first',store) cave(p,'ammo_second',store)
+    else cave(p,id==10 and 'police' or 'reputation',store) end
+  elseif id==11 or id==12 then
+    local s=p.reload or p.hacking
+    patch(p,s,string.rep(raw('90'),#s.original))
+  elseif id==13 then
+    cave(p,'trip',function(s)
+      return raw('F3 0F 11 83')..dword(field(s,9,1))..raw('F3 0F 10 8B')..dword(field(s,20,1))
+    end)
+  elseif id==14 then
+    cave(p,'spider',function(s) return raw('C7 83')..dword(field(s,4))..string.pack('&lt;f',100)..s.original end)
+  elseif id==16 then patch(p,p.mission,raw('C3 90 90 90'))
+  else error('no handler') end
+end
+
+
+-- Recheck every full match, then give AA all assertions before any write.
+local function commit(p,undo)
+  assert(current(p.img),'process changed; refusing a stale write')
+  local checks,writes={},{}
+  if not undo then
+    for k in requirements[p.id]:gmatch('%S+') do
+      local s=p[k]
+      if not (k=='act1' and p.id~=0) then
+        assert(bytes(s.address,#s.raw)==s.raw,k..': opcode mismatch')
+        checks[#checks+1]=('assert(%X,%s)'):format(s.address,hex(s.raw))
+      end
+    end
+  end
+  for _,v in ipairs(p.patches) do
+    local expected=undo and v.replacement or v.original
+    local value=undo and v.original or v.replacement
+    assert(bytes(v.at,#expected)==expected,'opcode mismatch before write')
+    checks[#checks+1]=('assert(%X,%s)'):format(v.at,hex(expected))
+    writes[#writes+1]=('%X:\n db %s'):format(v.at,hex(value))
+  end
+  local ok,why=autoAssemble(table.concat(checks,'\n')..'\n'..table.concat(writes,'\n'))
+  assert(ok,'opcode mismatch or assembly failed: '..tostring(why))
+end
+
+local function owner(p)
+  local ptr=readQword(p.slot)
+  assert(ptr and ptr~=0,'load a single-player save first')
+  return ptr
+end
+local function police(p,undo)
+  if undo then
+    if owner(p)~=p.owner then return end
+    local cleared=bytes(p.owner+p.clear,2)
+    assert(cleared=='\0\0' or cleared=='\1\0','unexpected police request state')
+    p.patches[2].replacement=cleared
+  else
+    p.owner=owner(p)
+    assert(bytes(p.owner+p.flag,1)=='\1' and bytes(p.owner+p.clear,2)=='\0\0','police disabled by mission or busy')
+    patch(p,{at=p.owner+p.flag,original=bytes(p.owner+p.flag,1)},'\0')
+    patch(p,{at=p.owner+p.clear,original=bytes(p.owner+p.clear,2)},'\1\0')
+  end
+  assert(owner(p)==p.owner,'police owner changed')
+  commit(p,undo)
+end
+local function resource(p)
+  local ptr=owner(p)
+  local addr=ptr+p.value
+  local n,level=readInteger(addr),readInteger(ptr+p.level)
+  local rec=getAddressList().getMemoryRecordByID(p.id)
+  assert(n and n&gt;=0 and n&lt;0x7FFFFE0C and level and level&gt;=1 and level&lt;=50,'invalid player data')
+  local once=p.id==18 or p.id==19
+  if once then
+    local isLevel=p.id==18
+    local title=isLevel and 'Set Level' or 'Set Total XP'
+    local prompt=isLevel and ('Current level: %d. Enter a target level up to 50.'):format(level)
+      or ('Current XP: %d. Enter the new total XP, not an increment.'):format(n)
+    local answer=inputQuery(title,prompt,isLevel and '50' or tostring(n))
+    if answer~=nil and answer~=false then
+      local target=tonumber(answer:match('^%s*(%d+)%s*$') or '')
+      assert(target and target&gt;=n,'Enter a whole number at least as high as the current value')
+      if isLevel then
+        assert(target&lt;=50,'Maximum level is 50')
+      else
+        -- Keep the existing player-data guard. This is not an XP cap.
+        assert(target&lt;0x7FFFFE0C,'XP outside supported integer range')
+      end
+      if target~=n then
+        assert(current(p.img) and owner(p)==ptr and readInteger(ptr+p.level)==level
+          and readInteger(addr)==n,'Player or progression changed. Try again')
+        assert(writeInteger(addr,target) and readInteger(addr)==target,'progression update failed')
+      end
+    end
+  end
+  local floor=math.max(n,p.id==3 and 99999998 or 99)
+  p.timer=createTimer(getMainForm(),false)
+  p.timer.Interval=60
+  p.timer.OnTimer=function()
+    if once then rec.Active=false return end
+    local valid=current(p.img) and readQword(p.slot)==ptr
+    local value=valid and readInteger(addr)
+    if not value or (value&lt;floor and not writeInteger(addr,floor)) then
+      rec.Active=false
+      print(name(p.id)..': player changed, disabled')
+    end
+  end
+  p.timer.Enabled=true
+end
+local function stop(id)
+  local p=active[id]
+  if not p then return end
+  if id==0 and (active[1] or active[2]) then return end
+  if p.timer then p.timer.destroy()
+  elseif id==9 then police(p,true)
+  else commit(p,true) release(p) end
+  active[id]=nil
+end
+local function start(p)
+  if p.player then resource(p)
+  elseif p.wanted then police(p,false)
+  else
+    local ok,msg=pcall(function() prepare(p) commit(p,false) end)
+    if not ok then release(p) error(msg,0) end
+  end
+  active[p.id]=p
+end
+local function dropUnused()
+  if active[0] and not active[1] and not active[2] and not getAddressList().getMemoryRecordByID(0).Active then stop(0) end
+end
+function W.change(id,on)
+  local label=name(id)
+  local ok,msg=pcall(function()
+    if not on then stop(id)
+    elseif not active[id] then
+      local p=resolve(id,label)
+      if (id==1 or id==2) and not active[0] then
+        start({id=0,img=p.img,act1=p.act1,patches={},blocks={}})
+      end
+      start(p)
+    end
+    if id==1 or id==2 then dropUnused() end
+  end)
+  if not ok then
+    if (id==1 or id==2) and on then pcall(dropUnused) end
+    fail(label,tostring(msg))
+  end
+end
+
+-- Non-blocking startup. Never enable a record from the timer.
+local function poll(t)
+  local support=getAddressList().getMemoryRecordByID(0)
+  if not support or support.Description~='Health and Fast Kill support (automatic)' then
+    t.destroy()
+    W.waiter=nil
+    return
+  end
+  local ok,img,why=pcall(discover)
+  if ok and img then
+    t.destroy()
+    W.waiter=nil
+    return
+  end
+  local status=tostring(ok and why or img)
+  if status~=W.status then print('[Watch Dogs] '..status) W.status=status end
+end
+W.waiter=createTimer(getMainForm(),false)
+W.waiter.Interval=500
+W.waiter.OnTimer=poll
+W.waiter.Enabled=true
+</LuaScript>
+</CheatTable>
+
