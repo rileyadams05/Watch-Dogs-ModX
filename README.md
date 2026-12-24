@@ -18,6 +18,5 @@ BUDM4N created these cheats for direct integration into Mod X. Once available, p
 
 ## Compatibility
 
-Tested with Cheat Engine 7.7 on Steam. Level 50 and 127,500 XP persisted after saving and reloading. One-click execution in Mod X, Epic Games Store and standalone Ubisoft Connect remain unverified.
 
 [GNU GPL v3.0](LICENSE)
