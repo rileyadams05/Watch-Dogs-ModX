@@ -1,1 +1,0 @@
-[{"atMs":0,"action":"move","dx":373,"dy":-13},{"atMs":550,"action":"buttondown","key":"left"},{"atMs":640,"action":"buttonup","key":"left"},{"atMs":1790,"action":"move","dx":-373,"dy":13},{"atMs":2190,"action":"buttondown","key":"left"},{"atMs":2280,"action":"buttonup","key":"left"},{"atMs":3180,"action":"buttondown","key":"left"},{"atMs":3270,"action":"buttonup","key":"left"}]
