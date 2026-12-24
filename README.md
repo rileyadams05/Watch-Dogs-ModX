@@ -15,5 +15,12 @@
 
 ## Compatibility
 
+| Storefront | Status |
+| --- | --- |
+| Steam | ✅ Verified |
+| Ubisoft Connect (standalone) | Needs community testing |
+| Epic Games Store | Needs community testing |
+
+If you own either untested version, please [report your results](https://github.com/rileyadams05/Watch-Dogs-ModX/issues) with the storefront, game version and cheats you tried. Submit fixes through a [pull request](https://github.com/rileyadams05/Watch-Dogs-ModX/pulls). BUDM4N will review and approve changes before they’re merged.
 
 [GNU GPL v3.0](LICENSE)
