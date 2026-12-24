@@ -1,9 +1,6 @@
 # Watch Dogs | Mod X
 
-**18 single-player cheats** · BUDM4N · Watch Dogs (2014) · PC 1.06.329
-
-BUDM4N created these cheats for direct integration into Mod X. Once available, players will access them from the Watch Dogs page in Mod X without a separate installation.
-
+**18 single-player cheats** · BUDM4N · Watch Dogs (2014) · PC Version
 ## Available cheats
 
 | Category | Cheats |
