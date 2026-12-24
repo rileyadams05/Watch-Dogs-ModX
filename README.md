@@ -15,9 +15,6 @@ BUDM4N created these cheats for direct integration into Mod X. Once available, p
 | Stealth & Police | Undetected in Missions<br>Undetected by Police<br>No Wanted Level |
 | Progression | Infinite Cash<br>Infinite Skill Points<br>Full Reputation<br>Max Level (50)<br>Max XP (127,500) |
 
-## Progression
-
-The layout includes 16 toggles. **Max Level (50)** and **Max XP (127,500)** each have an Apply button. In the Aiden campaign, filling the XP bar alone left the level unchanged. Back up your save before changing progression.
 
 ## Compatibility
 
